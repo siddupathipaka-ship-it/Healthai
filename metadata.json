@@ -1,0 +1,6 @@
+{
+  "name": "HealthAI",
+  "description": "HealthAI — Your Personal Health Companion. Bilingual English and Telugu healthcare platform with AI health chat, symptom guidance, medicine manager, daily health tracker, private health records, and AI diet assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
